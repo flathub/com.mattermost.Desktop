@@ -53,8 +53,8 @@
                     "only-arches": [
                         "x86_64"
                     ],
-                    "url": "https://releases.mattermost.com/desktop/6.4.2/mattermost-desktop-6.4.2-linux-x64.tar.gz",
-                    "sha256": "1828718399ecddeae773fc0aa3bc0cdacc91eea46767b3a9a498f1c605cc3cdb",
+                    "url": "https://releases.mattermost.com/desktop/6.4.3/mattermost-desktop-6.4.3-linux-x64.tar.gz",
+                    "sha256": "cf597056b4ee4fadb1493a08c371cf2b1e5a89c5e82c436dde03240aab741e7a",
                     "x-checker-data": {
                         "is-main-source": true,
                         "type": "anitya",
@@ -69,8 +69,8 @@
                     "only-arches": [
                         "aarch64"
                     ],
-                    "url": "https://releases.mattermost.com/desktop/6.4.2/mattermost-desktop-6.4.2-linux-arm64.tar.gz",
-                    "sha256": "bb06309c812b2939e7a87e7421f3d4048d3d4702c6f385ab9383f929adda7cb0",
+                    "url": "https://releases.mattermost.com/desktop/6.4.3/mattermost-desktop-6.4.3-linux-arm64.tar.gz",
+                    "sha256": "250ed7ee53f3112f448fee3ad7b83e9fd06cb1b8c2b3d0ab147936507eb642f3",
                     "x-checker-data": {
                         "is-main-source": true,
                         "type": "anitya",
@@ -94,8 +94,8 @@
                 },
                 {
                     "type": "file",
-                    "url": "https://github.com/mattermost/desktop/archive/v6.4.2.tar.gz",
-                    "sha256": "20d13ea136da2599936431198d57d73dde716147efaa40943aa39ed03e14eac2",
+                    "url": "https://github.com/mattermost/desktop/archive/v6.4.3.tar.gz",
+                    "sha256": "df2d606826c4910231f1b499285dfc5212b85b277957b4702c79cf467d8a43b9",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 215074,
